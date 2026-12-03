@@ -1,0 +1,18 @@
+{
+ "version": "v1.5",
+ "date": "2026-12-03",
+ "game": "Dragon Quest & Final Fantasy in Itadaki Street Special (Japan) / SLPM-65797 / PS2",
+ "asset": "Itadaki_Street_Special_KO_v1.5.xdelta",
+ "asset_size": 68152990,
+ "asset_md5": "245e03aef142fb18815ecb51282f0dc5",
+ "asset_sha256": "5d18569194d49022d47a407794f1bcecad5e2ff103bf6141aa02250f4c159571",
+ "xdelta_options": "xdelta3 -e -0 (no compression level)",
+ "source_iso_size": 1608712192,
+ "source_iso_md5": "ae3989e5d7a0c9881268ca9dcbeba1b6",
+ "source_iso_sha1": "92b5f5983112aaaf64f71cbdd9173e7b90a08c11",
+ "source_iso_sha256": "9e8f94b2fc8303e67d6b11afc34567233cbf8b1d70f97d99b200acdcaddb3279",
+ "output_iso_size": 1608712192,
+ "output_iso_md5": "59d4a305fd47c3dc76dd2e8db9be4f7e",
+ "output_iso_sha1": "9278da0fdc44ce7172f8e37c2bf5d68477bf2a19",
+ "output_iso_sha256": "95a226e7cbcb7431518d3cd088d462ff0b7513045354ae5f7ff6e4db7dc007e3"
+}
